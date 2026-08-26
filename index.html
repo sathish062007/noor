@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumisight Optometry Clinic | Dr. Noor Mohammad | See a Brighter Tomorrow</title>
+  <meta name="description" content="Lumisight Optometry Clinic, led by Dr. Noor Mohammad, Optometry Specialist. Free Eye Test, New Frames & Lenses, comprehensive eye exams, and precision vision care in Lathuvadi, Thalaivasal, Salem.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION BAR
+       ========================================================================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <!-- Brand Logo -->
+      <a href="#home" class="nav-brand" aria-label="Lumisight Home">
+        <img src="logo.jpg" alt="Lumisight Optometry Logo" class="logo-img">
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Dr. Noor Mohammad</a></li>
+          <li><a href="#services" class="nav-link">Services &amp; Eyewear</a></li>
+          <li><a href="#why-us" class="nav-link">Why Choose Lumisight</a></li>
+          <li><a href="#testimonials" class="nav-link">Patient Stories</a></li>
+          <li><a href="#appointment" class="nav-link">Appointment</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav CTA Button -->
+      <div class="nav-actions">
+        <a href="#appointment" class="btn btn-pink-sm">Book Free Eye Test</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION WITH VISION SIMULATOR & PROMO BADGE
+       ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-content">
+          
+          <!-- Promo Banner Pill -->
+          <div class="hero-tagline">
+            <span class="badge-dot"></span>
+            <span>🎁 FREE EYE TEST &amp; NEW FRAME COLLECTION AVAILABLE</span>
+          </div>
+
+          <h1 class="hero-title" style="color: #123C69;">
+            <span style="color: #123C69;">See a Brighter</span> Tomorrow.
+          </h1>
+
+          <p class="hero-description">
+            Welcome to <strong>Lumisight</strong>, where state-of-the-art diagnostic technology meets compassionate, doctor-led vision care. Get a <strong>Free Eye Test</strong> and explore our latest <strong>New Frames &amp; Lenses Collection</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#appointment" class="btn btn-pink-sm" style="padding: 12px 24px; font-size: 0.95rem;">
+              <span>Book Free Eye Test</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 6px;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn btn-secondary">View New Frames &amp; Lenses</a>
+          </div>
+
+          <!-- Doctor Badge with Doctor Photo Avatar -->
+          <div class="hero-doctor-badge">
+            <div class="doctor-avatar-sm">
+              <img src="doctor.jpg" alt="Dr. Noor Mohammad" class="doctor-avatar-img">
+            </div>
+            <div class="doctor-info-sm">
+              <h4 style="color: #123C69;">Dr. Noor Mohammad</h4>
+              <p>Optometry Specialist &amp; Medical Director</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Card with Interactive Clarity Slider -->
+        <div class="hero-visual">
+          
+          <div class="hero-card">
+            
+            <!-- Simulated Eye Chart Card -->
+            <div class="vision-simulator-box">
+              <div class="eye-chart-sim" id="eyeChartSim">
+                <div class="chart-line chart-line-1" style="color: #123C69;">E</div>
+                <div class="chart-line chart-line-2">F P</div>
+                <div class="chart-line chart-line-3">T O Z</div>
+                <div class="chart-line chart-line-4">L P E D</div>
+              </div>
+
+              <!-- Interactive Slider -->
+              <div class="slider-container">
+                <div class="slider-label">
+                  <span>Visual Clarity Test</span>
+                  <span style="color: #123C69;">Interactive Lens Focus</span>
+                </div>
+                <input type="range" id="claritySlider" class="clarity-slider" min="0" max="10" value="8" aria-label="Adjust vision clarity focus">
+              </div>
+            </div>
+
+            <div style="text-align: center;">
+              <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; color: #123C69;">Free Eye Test &amp; Prescription Check</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">Advanced digital retinal imaging &amp; customized clarity solutions.</p>
+            </div>
+
+            <!-- Floating Highlights -->
+            <div class="floating-badge floating-badge-1">
+              <div class="badge-icon badge-icon-blue" style="background: #123C69;">
+                <span>🆓</span>
+              </div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-light);">Special Offer</div>
+                <div>100% Free Eye Test</div>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-2">
+              <div class="badge-icon badge-icon-pink">
+                <span>👓</span>
+              </div>
+              <div>
+                <div style="font-size:0.75rem; color:var(--text-light);">New Arrival</div>
+                <div>Latest Frames &amp; Lenses</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Key Clinic Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" style="color: #123C69;">2+</div>
+            <div class="stat-label">Years Clinical Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" style="color: #123C69;">100+</div>
+            <div class="stat-label">Happy Patients Served</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" style="color: #123C69;">FREE</div>
+            <div class="stat-label">Comprehensive Eye Screening</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" style="color: #123C69;">NEW</div>
+            <div class="stat-label">Frames &amp; Lens Collection</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT SECTION - DR. NOOR MOHAMMAD PHOTO & DETAILS
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="about">
+    <div class="container">
+      <div class="about-grid">
+        
+        <!-- Doctor Profile Card with Real Photo -->
+        <div class="about-image-card">
+          <div class="doctor-photo-container">
+            <img src="doctor.jpg" alt="Dr. Noor Mohammad - Optometry Specialist" class="doctor-photo">
+            <div class="doctor-badge-overlay">
+              <h3>Dr. Noor Mohammad</h3>
+              <p>Optometry Specialist</p>
+              <div style="font-size: 0.85rem; color: #ffffff; margin-top: 4px;">
+                🎓 Dhanalakshmi Srinivasan University
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio & Details -->
+        <div>
+          <div class="section-badge">
+            <span class="badge-dot"></span>
+            <span>About Dr. Noor Mohammad</span>
+          </div>
+
+          <h2 class="section-title" style="color: #123C69;">Dr. Noor Mohammad</h2>
+          <div style="font-size: 1.25rem; font-weight: 800; color: #123C69; margin-bottom: 20px;">
+            Optometry Specialist
+          </div>
+
+          <p class="section-description" style="margin-bottom: 18px;">
+            Dr. Noor Mohammad is an Optometry Specialist dedicated to providing personalized and professional eye-care services. He completed his studies at <strong>Dhanalakshmi Srinivasan University, Perambalur</strong>, with a focus on optometry and vision care.
+          </p>
+
+          <p style="color: var(--text-secondary); margin-bottom: 28px; font-size: 1.05rem; line-height: 1.7;">
+            At Lumisight, Dr. Noor Mohammad focuses on comprehensive vision assessment, eye-care guidance, and helping patients maintain clear and healthy vision through personalized care, <strong>free eye tests</strong>, and <strong>custom frame fittings</strong>.
+          </p>
+
+          <!-- Education & Specialization Cards -->
+          <div class="about-features" style="grid-template-columns: 1fr; gap: 16px; margin-bottom: 32px;">
+            <div class="feature-pill" style="padding: 16px 20px;">
+              <div class="pill-icon" style="background: rgba(18, 60, 105, 0.1); color: #123C69;">🎓</div>
+              <div>
+                <div style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">Education</div>
+                <div style="font-weight: 800; color: #123C69; font-size: 0.98rem;">Dhanalakshmi Srinivasan University, Perambalur</div>
+              </div>
+            </div>
+
+            <div class="feature-pill" style="padding: 16px 20px;">
+              <div class="pill-icon" style="background: rgba(18, 60, 105, 0.1); color: #123C69;">👁️</div>
+              <div>
+                <div style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">Specialization</div>
+                <div style="font-weight: 800; color: #123C69; font-size: 0.98rem;">Optometry &amp; Vision Care</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="doctor-signature-block">
+            <div>
+              <div style="font-weight: 800; font-size: 1.1rem; color: #123C69;">Dr. Noor Mohammad</div>
+              <div class="doctor-title-tag" style="color: #123C69;">Optometry Specialist</div>
+            </div>
+            <a href="#appointment" class="btn btn-pink-sm" style="padding: 10px 20px; font-size: 0.88rem;">
+              Book Free Eye Test
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SERVICES & EYEWEAR SECTION
+       ========================================================================== -->
+  <section class="section" id="services">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-badge">
+          <span class="badge-dot"></span>
+          <span>Services &amp; Eyewear</span>
+        </div>
+        <h2 class="section-title" style="color: #123C69;">Specialized Eye Care &amp; New Collections</h2>
+        <p class="section-description">
+          From 100% Free Eye Tests to brand new optical frame collections, Lumisight delivers modern optometric solutions for your visual clarity and style.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        
+        <!-- FEATURED SERVICE: FREE EYE TEST -->
+        <div class="service-card" style="border: 2px solid #123C69; background: linear-gradient(180deg, rgba(18, 60, 105, 0.04) 0%, #ffffff 100%);">
+          <div style="position: absolute; top: 16px; right: 16px; background: #123C69; color: white; padding: 4px 12px; border-radius: 50px; font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px;">
+            100% FREE
+          </div>
+          <div class="service-icon-wrapper" style="background: rgba(18, 60, 105, 0.12); color: #123C69;">
+            🎁
+          </div>
+          <h3 class="service-title" style="color: #123C69;">Free Eye Test &amp; Screening</h3>
+          <p class="service-text">
+            Complimentary visual acuity assessment, refractive error screening, and digital vision testing led by Dr. Noor Mohammad for all patients.
+          </p>
+          <a href="#appointment" class="service-link" data-service="Free Eye Test" style="color: #123C69;">
+            <span>Book Free Test Now</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- FEATURED SERVICE: NEW FRAMES & LENSES -->
+        <div class="service-card" style="border: 2px solid var(--accent-purple); background: linear-gradient(180deg, rgba(139, 92, 246, 0.04) 0%, #ffffff 100%);">
+          <div style="position: absolute; top: 16px; right: 16px; background: var(--accent-purple); color: white; padding: 4px 12px; border-radius: 50px; font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px;">
+            NEW ARRIVAL
+          </div>
+          <div class="service-icon-wrapper icon-purple">
+            👓
+          </div>
+          <h3 class="service-title" style="color: #123C69;">New Frames &amp; Lens Collection</h3>
+          <p class="service-text">
+            Explore our newly arrived designer optical frames, lightweight titanium glasses, blue-light filtering lenses, anti-glare coatings, and progressives.
+          </p>
+          <a href="#appointment" class="service-link" data-service="New Frames & Lenses Selection" style="color: var(--accent-purple);">
+            <span>Explore Frame Fitting</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper icon-blue" style="background: rgba(18, 60, 105, 0.1); color: #123C69;">
+            👁️
+          </div>
+          <h3 class="service-title" style="color: #123C69;">Comprehensive Vision Care</h3>
+          <p class="service-text">
+            Detailed examinations of ocular health, intraocular pressure checks, and prescription customization for everyday reading and computer work.
+          </p>
+          <a href="#appointment" class="service-link" data-service="Comprehensive Eye Exam" style="color: #123C69;">
+            <span>Book Consultation</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper icon-cyan">
+            🔍
+          </div>
+          <h3 class="service-title" style="color: #123C69;">Contact Lens Fitting</h3>
+          <p class="service-text">
+            Precision mapping for soft, rigid gas-permeable, multifocal, and toric contact lenses tailored to astigmatism and presbyopia.
+          </p>
+          <a href="#appointment" class="service-link" data-service="Contact Lens Fitting">
+            <span>Schedule Fitting</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper icon-orange">
+            💧
+          </div>
+          <h3 class="service-title" style="color: #123C69;">Dry Eye Therapy</h3>
+          <p class="service-text">
+            Targeted therapies for meibomian gland dysfunction, chronic irritation, and digital screen eye strain to restore natural tear film hydration.
+          </p>
+          <a href="#appointment" class="service-link" data-service="Dry Eye Therapy">
+            <span>Get Relief</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper icon-pink">
+            👶
+          </div>
+          <h3 class="service-title" style="color: #123C69;">Pediatric Eye Care</h3>
+          <p class="service-text">
+            Gentle vision screening specifically designed for children to monitor visual growth, lazy eye prevention, and myopia management.
+          </p>
+          <a href="#appointment" class="service-link" data-service="Pediatric Eye Care">
+            <span>Book Pediatric Test</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       WHY CHOOSE LUMISIGHT SECTION
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="why-us">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-badge">
+          <span class="badge-dot"></span>
+          <span>The Lumisight Advantage</span>
+        </div>
+        <h2 class="section-title" style="color: #123C69;">Why Choose Lumisight?</h2>
+        <p class="section-description">
+          We combine clinical excellence with warm personal attention, giving you confidence in every aspect of your vision care.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        
+        <div class="why-card">
+          <div class="why-number">01</div>
+          <h3 class="why-title" style="color: #123C69;">Free Eye Testing</h3>
+          <p class="why-desc">
+            Enjoy 100% complimentary vision testing and prescription checks conducted directly by Optometry Specialist Dr. Noor Mohammad.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">02</div>
+          <h3 class="why-title" style="color: #123C69;">New Frame &amp; Lens Collections</h3>
+          <p class="why-desc">
+            Browse our newest trendy frames, unbreakable child-friendly glasses, anti-glare computer lenses, and progressive optics.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">03</div>
+          <h3 class="why-title" style="color: #123C69;">Doctor-Led Care</h3>
+          <p class="why-desc">
+            Direct 1-on-1 consultations with Dr. Noor Mohammad, ensuring thorough explanations and personalized treatment plans.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">04</div>
+          <h3 class="why-title" style="color: #123C69;">Patient-First Comfort</h3>
+          <p class="why-desc">
+            Relaxed clinic environment with zero-rush consultations designed for your comfort, questions, and total peace of mind.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">05</div>
+          <h3 class="why-title" style="color: #123C69;">Transparent Pricing</h3>
+          <p class="why-desc">
+            Clear explanation of all vision checks, frame pricing, and lens options with no hidden fees or unexpected costs.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">06</div>
+          <h3 class="why-title" style="color: #123C69;">Instant WhatsApp Booking</h3>
+          <p class="why-desc">
+            Easy online appointment requests sent directly to our WhatsApp numbers for quick confirmation and minimum waiting.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIALS & FAQ SECTION
+       ========================================================================== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-badge">
+          <span class="badge-dot"></span>
+          <span>Patient Experiences</span>
+        </div>
+        <h2 class="section-title" style="color: #123C69;">What Our Patients Say</h2>
+        <p class="section-description">
+          Read real feedback from patients who trust Dr. Noor Mohammad and Lumisight for their vision needs.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            “The Free Eye Test at Lumisight was so thorough! Dr. Noor Mohammad helped me pick out a awesome new blue-light filter frame from their new collection.”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar" style="color: #123C69;">MS</div>
+            <div class="author-info">
+              <h5 style="color: #123C69;">Michael S.</h5>
+              <p>Verified Patient</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            “Excellent service in Thalaivasal! Got my vision tested for free and ordered comfortable progressive lenses. Highly recommended!”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar" style="color: #123C69;">AR</div>
+            <div class="author-info">
+              <h5 style="color: #123C69;">Ayesha R.</h5>
+              <p>Verified Patient</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            “Brought my family for eye checks. Dr. Noor Mohammad was so patient and encouraging. The new frame selection is fantastic!”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar" style="color: #123C69;">DK</div>
+            <div class="author-info">
+              <h5 style="color: #123C69;">David K.</h5>
+              <p>Verified Patient</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ Accordion Header -->
+      <div class="section-header" style="margin-top: 60px; margin-bottom: 40px;">
+        <div class="section-badge">
+          <span class="badge-dot"></span>
+          <span>Common Questions</span>
+        </div>
+        <h2 class="section-title" style="color: #123C69;">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+        
+        <div class="faq-item">
+          <button class="faq-header" style="color: #123C69;">
+            <span>Is the Eye Test at Lumisight really free?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-content">
+            <p>Yes! We offer 100% complimentary vision tests and screening to help our community maintain clear and healthy vision.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header" style="color: #123C69;">
+            <span>What types of new frames and lenses are available?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-content">
+            <p>We stock the latest lightweight trendy frames, blue-cut computer lenses, anti-glare photochromic (transition) lenses, progressive lenses, and durable pediatric frames.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header" style="color: #123C69;">
+            <span>How do I book a appointment for a Free Eye Test?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-content">
+            <p>Simply select "Free Eye Test" in our online appointment form below or send us a message directly via WhatsApp at +91 9345679091!</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       APPOINTMENT SECTION
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="appointment">
+    <div class="container">
+      
+      <div class="appointment-container">
+        
+        <div class="appointment-header">
+          <div class="section-badge" style="background: rgba(18, 60, 105, 0.1); color: #123C69;">
+            <span class="badge-dot" style="background: #123C69;"></span>
+            <span>Free Eye Test Booking</span>
+          </div>
+          <h2 class="section-title" style="color: #123C69;">Schedule Your Visit</h2>
+          <p class="section-description">
+            Book your <strong>Free Eye Test</strong> or <strong>New Frame Consultation</strong> with Dr. Noor Mohammad. Details will be automatically sent via WhatsApp.
+          </p>
+        </div>
+
+        <!-- Appointment Form -->
+        <form class="appointment-form" id="appointmentForm" novalidate>
+          <div class="form-grid">
+            
+            <!-- Name -->
+            <div class="form-group">
+              <label for="fullName" class="form-label" style="color: #123C69;">Full Name *</label>
+              <input type="text" id="fullName" class="form-control" placeholder="e.g. John Doe" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="phoneNumber" class="form-label" style="color: #123C69;">Phone Number *</label>
+              <input type="tel" id="phoneNumber" class="form-control" placeholder="e.g. +91 9345679091" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="emailAddress" class="form-label" style="color: #123C69;">Email Address *</label>
+              <input type="email" id="emailAddress" class="form-control" placeholder="e.g. mbnoor210@gmail.com" required>
+            </div>
+
+            <!-- Preferred Date -->
+            <div class="form-group">
+              <label for="preferredDate" class="form-label" style="color: #123C69;">Preferred Date *</label>
+              <input type="date" id="preferredDate" class="form-control" required>
+            </div>
+
+            <!-- Preferred Time -->
+            <div class="form-group">
+              <label for="preferredTime" class="form-label" style="color: #123C69;">Preferred Time *</label>
+              <select id="preferredTime" class="form-control" required>
+                <option value="" disabled selected>Select a time slot...</option>
+                <option value="09:00 AM">09:00 AM - 10:30 AM (Morning)</option>
+                <option value="11:00 AM">11:00 AM - 12:30 PM (Late Morning)</option>
+                <option value="02:00 PM">02:00 PM - 03:30 PM (Afternoon)</option>
+                <option value="04:00 PM">04:00 PM - 05:30 PM (Late Afternoon)</option>
+                <option value="06:00 PM">06:00 PM - 07:00 PM (Evening)</option>
+              </select>
+            </div>
+
+            <!-- Service Dropdown -->
+            <div class="form-group">
+              <label for="serviceRequired" class="form-label" style="color: #123C69;">Service Required *</label>
+              <select id="serviceRequired" class="form-control" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option value="Free Eye Test">🆓 Free Eye Test &amp; Screening</option>
+                <option value="New Frames &amp; Lenses Selection">👓 New Frames &amp; Lenses Selection</option>
+                <option value="Comprehensive Vision Care">👁️ Comprehensive Vision Care</option>
+                <option value="Contact Lens Fitting">🔍 Contact Lens Fitting</option>
+                <option value="Dry Eye Therapy">💧 Dry Eye Therapy</option>
+                <option value="Pediatric Eye Care">👶 Pediatric Eye Care</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group full-width">
+              <label for="message" class="form-label" style="color: #123C69;">Message / Special Notes (Optional)</label>
+              <textarea id="message" class="form-control" placeholder="Mention frame preferences, computer screen fatigue, or specific notes for Dr. Noor Mohammad..."></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-group full-width">
+              <button type="submit" class="btn btn-primary btn-block" style="padding: 16px;">
+                <span>Book Appointment via WhatsApp</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+          </div>
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      
+      <div class="section-header">
+        <div class="section-badge">
+          <span class="badge-dot"></span>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="section-title" style="color: #123C69;">Visit or Contact Us</h2>
+        <p class="section-description">
+          We are conveniently located in Thalaivasal and ready to assist with your Free Eye Test and frame selection.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Cards -->
+        <div class="contact-info-cards">
+          
+          <div class="contact-card">
+            <div class="contact-icon icon-blue" style="background: rgba(18, 60, 105, 0.1); color: #123C69;">
+              📍
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #123C69;">Clinic Location</h4>
+              <p>
+                <strong>Lumisight Optometry Clinic</strong><br>
+                Lathuvadi (PO), Thalaivasal (TK),<br>
+                Salem (DT), Pin code: 636116
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon icon-cyan">
+              📞
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #123C69;">Phone &amp; WhatsApp Numbers</h4>
+              <p>
+                <strong>Primary Line:</strong> <a href="https://wa.me/919345679091" target="_blank" rel="noopener noreferrer" style="color: #123C69; font-weight: 700;">+91 9345679091</a><br>
+                <strong>Secondary Line:</strong> <a href="https://wa.me/918838303167" target="_blank" rel="noopener noreferrer" style="color: #123C69; font-weight: 700;">+91 8838303167</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon icon-purple">
+              ✉️
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #123C69;">Email Enquiries</h4>
+              <p>
+                <a href="mailto:mbnoor210@gmail.com" style="color: #123C69; font-weight: 700; text-decoration: underline;">mbnoor210@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon icon-pink">
+              📸
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #123C69;">Instagram Profile</h4>
+              <p>
+                <a href="https://www.instagram.com/mr_n_o_o_r_214?igsi=MXhuemZicWl6Ynd6Zg==" target="_blank" rel="noopener noreferrer" style="color: #123C69; font-weight: 700;">
+                  @mr_n_o_o_r_214 ↗
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon icon-orange">
+              🕒
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #123C69;">Clinic Hours</h4>
+              <p>Mon - Fri: 8:00 AM - 7:00 PM<br>Saturday: 9:00 AM - 5:00 PM<br>Sunday: By Emergency Appointment</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Map / Clinic Graphic Card -->
+        <div class="map-placeholder">
+          <div style="font-size: 3rem; margin-bottom: 12px; color: #123C69;">📍</div>
+          <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; color: #123C69;">Lumisight Optometry Clinic</h3>
+          <p style="color: #123C69; font-weight: 700; font-size: 0.95rem; margin-bottom: 16px; line-height: 1.5;">
+            Lathuvadi (PO), Thalaivasal (TK),<br>Salem (DT), Pin code: 636116
+          </p>
+          <p style="color: var(--text-secondary); max-width: 320px; font-size: 0.9rem; margin-bottom: 20px;">
+            Visit us for your Free Eye Test &amp; latest Frames Collection!
+          </p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 16px;">
+            <a href="https://maps.google.com/?q=Lumisight+Optometry+Clinic+Lathuvadi+Thalaivasal+Salem+636116" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.9rem;">
+              <span>Open in Google Maps ↗</span>
+            </a>
+            <a href="https://wa.me/919345679091" target="_blank" class="btn btn-secondary" style="padding: 10px 18px; font-size: 0.9rem;">
+              <span>WhatsApp Us</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Brand Col -->
+        <div class="footer-brand">
+          <img src="logo.jpg" alt="Lumisight Logo" class="footer-logo">
+          <p>
+            <strong>Lumisight Optometry Clinic</strong><br>
+            Lathuvadi (PO), Thalaivasal (TK),<br>
+            Salem (DT), Pin code: 636116<br><br>
+            Led by Dr. Noor Mohammad, Optometry Specialist. Offering Free Eye Tests, New Frames &amp; Lens Collections, and clear vision for every patient.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Dr. Noor Mohammad</a></li>
+            <li><a href="#services">Services &amp; Eyewear</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#appointment">Book Free Eye Test</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Our Specialities</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Free Eye Examination</a></li>
+            <li><a href="#services">New Frames &amp; Lenses</a></li>
+            <li><a href="#services">Contact Lens Fitting</a></li>
+            <li><a href="#services">Dry Eye Therapy</a></li>
+            <li><a href="#services">Pediatric Eye Care</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours & Contact -->
+        <div class="footer-col">
+          <h4>Clinic Contact</h4>
+          <p style="font-size: 0.95rem; line-height: 1.6;">
+            <strong>Full Address:</strong><br>
+            Lumisight Optometry Clinic,<br>
+            Lathuvadi (PO), Thalaivasal (TK),<br>
+            Salem (DT), Pin code: 636116<br><br>
+            <strong>Instagram:</strong><br>
+            <a href="https://www.instagram.com/mr_n_o_o_r_214?igsi=MXhuemZicWl6Ynd6Zg==" target="_blank" style="color: #38bdf8; font-weight: 700;">@mr_n_o_o_r_214 ↗</a><br>
+            <strong>Email:</strong><br>
+            <a href="mailto:mbnoor210@gmail.com" style="color: #38bdf8; font-weight: 700;">mbnoor210@gmail.com</a><br>
+            <strong>WhatsApp:</strong><br>
+            <a href="https://wa.me/919345679091" target="_blank" style="color: #38bdf8; font-weight: 700;">+91 9345679091</a> / 
+            <a href="https://wa.me/918838303167" target="_blank" style="color: #38bdf8; font-weight: 700;">+91 8838303167</a><br>
+            <strong>Doctor:</strong> Dr. Noor Mohammad
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Lumisight Optometry Clinic. All Rights Reserved.</div>
+        <div style="font-weight: 600; color: #cbd5e1;">
+          Designed by <a href="https://www.instagram.com/hasatz_solutions?igsi=YTJra3RnbTBhNzlj" target="_blank" rel="noopener noreferrer" style="color: #ec4899; font-weight: 700; text-decoration: underline;">Hasatzsolutions Private Limited ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       SUCCESS APPOINTMENT MODAL POPUP WITH WHATSAPP DIRECT BUTTONS
+       ========================================================================== -->
+  <div class="modal-backdrop" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+
+      <h3 class="modal-title" id="modalTitle" style="color: #123C69;">Appointment Sent to WhatsApp!</h3>
+      <p class="modal-text">
+        Your appointment request for <strong>Dr. Noor Mohammad</strong> is ready. Click below to send your details directly via WhatsApp:
+      </p>
+
+      <!-- Appointment Summary Box -->
+      <div class="modal-summary">
+        <div class="summary-row">
+          <span class="summary-label">Reference Code:</span>
+          <span class="summary-val" id="summaryRef">LUMI-00000</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Patient Name:</span>
+          <span class="summary-val" id="summaryName">-</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Date:</span>
+          <span class="summary-val" id="summaryDate">-</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Time Slot:</span>
+          <span class="summary-val" id="summaryTime">-</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Service:</span>
+          <span class="summary-val" id="summaryService">-</span>
+        </div>
+      </div>
+
+      <!-- Dual WhatsApp Send Action Buttons -->
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px;">
+        <a id="btnWa1" href="#" target="_blank" class="btn btn-primary btn-block" style="background: #25D366; color: white;">
+          <span>💬 Send to +91 9345679091 (WhatsApp)</span>
+        </a>
+        <a id="btnWa2" href="#" target="_blank" class="btn btn-secondary btn-block" style="border-color: #25D366; color: #128C7E;">
+          <span>💬 Send to +91 8838303167 (WhatsApp)</span>
+        </a>
+      </div>
+
+      <button class="btn btn-block" id="closeModalBtn" style="background: #f1f5f9; color: var(--text-main);">Close / Done</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
